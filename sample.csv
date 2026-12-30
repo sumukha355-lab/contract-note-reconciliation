@@ -1,0 +1,5 @@
+reference,quantity,rate,reported_gross
+TEST-01,10,125.50,1255.00
+TEST-02,20,64.00,1280.03
+TEST-03,15,102.00,1528.00
+TEST-04,8,150.00,
